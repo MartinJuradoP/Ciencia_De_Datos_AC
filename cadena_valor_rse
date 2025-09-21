@@ -1,0 +1,28 @@
+// Integración de la Cadena de Valor por medio de la RSE
+digraph {
+	A [label=Sostenibilidad]
+	B [label="Cadena de Valor"]
+	C [label="Cadena de Valor Sostenible"]
+	D [label="Responsabilidad Social Empresarial"]
+	E [label="Cadena de Suministro"]
+	F [label="Cadena de Suministro Mundial"]
+	G [label="Cadena de Suministro Verde"]
+	H [label="Valor Económico"]
+	I [label="Valor Social"]
+	J [label="Valor Medioambiental"]
+	B -> D [label="se integra con"]
+	C -> A [label="potencia la"]
+	D -> A [label="para maximizar"]
+	D -> E [label="mejora la"]
+	E -> G [label="puede ser"]
+	E -> F [label="globalizada como"]
+	A -> H
+	A -> I
+	A -> J
+	B -> H [label=crea]
+	B -> I [label=crea]
+	G -> J [label=genera]
+	F -> H [label=impacta]
+	G -> A [label="contribuye a la"]
+	C -> D [label=refuerza]
+}
